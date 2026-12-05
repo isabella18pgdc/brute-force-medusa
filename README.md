@@ -14,6 +14,8 @@ O foco é defensivo: entender como a força bruta funciona para saber como parar
 
 Aqui eu pratiquei SSH e criação de usuário no Linux, o uso do Medusa com wordlist e a configuração do fail2ban. É um assunto que cai na Security+ e aparece em vaga de SOC. O projeto roda em cima do meu [homelab-firewall](https://github.com/isabella18pgdc/homelab-firewall).
 
+Comecei este projeto a partir de um desafio do bootcamp de cibersegurança da Santander Open Academy (na DIO) e adaptei ao meu home lab, indo além do pedido ao incluir a defesa com fail2ban e a parte de senha forte.
+
 ## Prints
 
 | Momento | Print |
